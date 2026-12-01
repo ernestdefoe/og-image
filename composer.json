@@ -15,12 +15,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\OgImage\\": "src/"
-        }
+            "ErnestDefoe\\OgImage\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\OgImage\\Tests\\": "tests/"
+            "ErnestDefoe\\OgImage\\Tests\\": "tests/"
         }
     },
     "extra": {

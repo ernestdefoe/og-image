@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OgImage\Content;
+namespace ErnestDefoe\OgImage\Content;
 
 use Flarum\Discussion\Discussion;
 use Flarum\Frontend\Document;

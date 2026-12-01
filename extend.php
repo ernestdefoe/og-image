@@ -1,6 +1,6 @@
 <?php
 
-use Ernestdefoe\OgImage\Content\AddOgMetaTags;
+use ErnestDefoe\OgImage\Content\AddOgMetaTags;
 use Flarum\Extend;
 
 return [

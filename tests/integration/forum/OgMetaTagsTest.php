@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OgImage\Tests\integration\forum;
+namespace ErnestDefoe\OgImage\Tests\integration\forum;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;
